@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Importancia del Control de Acceso | CyberSecurity Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-color: #f8f9fa;
+            --accent-color: #00d2ff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        /* Hero Header personalizado */
+        .hero-section {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 60px 0;
+            border-radius: 0 0 50px 50px;
+            margin-bottom: -50px;
+        }
+
+        /* Tarjeta del Artículo */
+        .article-card {
+            background: white;
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .main-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .content-padding {
+            padding: 40px;
+        }
+
+        /* Estilo de Subtítulos */
+        h3 {
+            color: #ffffff;
+            font-weight: 700;
+            margin-top: 30px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        /* Bloque destacado */
+        .highlight-box {
+            background: #f8f0ff;
+            border-left: 5px solid #764ba2;
+            padding: 20px;
+            border-radius: 8px;
+            font-style: italic;
+        }
+
+        .btn-back {
+            background: var(--primary-gradient);
+            border: none;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(118, 75, 162, 0.3);
+            transition: all 0.3s;
+        }
+
+        .btn-back:hover {
+            transform: scale(1.05);
+            color: white;
+            box-shadow: 0 6px 20px rgba(118, 75, 162, 0.5);
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="hero-section">
+    <div class="container">
+        <span class="badge-tag mb-3">Cybersecurity Intelligence</span>
+        <h1 class="display-4">Security Protocol _01</h1>
+        <p class="lead" style="color: #ffffff;">Protegiendo los activos digitales mediante controles rigurosos.</p>
+    </div>
+</header>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            
+            <article class="article-card">
+                <div class="content-padding">
+                    
+                    <h1 class="fw-bold mb-3" style="color: white;">Importancia del Control de Acceso</h1>
+
+                    <div class="d-flex align-items-center text-muted mb-4">
+                        <img src="https://ui-avatars.com/api/?name=Admin&background=00f2ff&color=000" class="rounded-circle me-2" width="35" alt="Autor">
+                        <span style="font-size: 0.9rem;">Por <strong>Security Lab</strong> · 10 de octubre de 2023 · 5 min lectura</span>
+                    </div>
+
+                    <hr style="border-color: #30363d;">
+
+                    <img src="https://cdn.prod.website-files.com/62e153e41d6ee298cc9a98f7/653279338630b88f082345fd_controles-de-acceso.png" width="850px"
+                         class="featured-image shadow-lg" alt="Security Infrastructure">
+
+                    <p class="fs-5 mt-4">
+                        El control de acceso es un principio fundamental de la seguridad informática. 
+                        Actúa como la <strong>primera línea de defensa</strong> en cualquier ecosistema digital, garantizando que el flujo de información sea seguro y controlado.
+                    </p>
+
+                    <div class="concept-box">
+                        Este control se basa principalmente en dos procesos críticos: la <strong>autenticación</strong> (¿quién eres?) 
+                        y la <strong>autorización</strong> (¿qué tienes permiso para hacer?).
+                    </div>
+
+                    <div class="row align-items-center my-5">
+                        <div class="col-md-7">
+                            <h3>¿Por qué es vital hoy?</h3>
+                            <p>
+                                Implementar un control de acceso adecuado permite proteger la información sensible, 
+                                prevenir accesos no autorizados y reducir drásticamente la superficie de ataque. 
+                                En la era del teletrabajo, este mecanismo es el núcleo de la confianza digital.
+                            </p>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=600" 
+                                 class="img-fluid rounded-4 shadow border-1 border-secondary" alt="Secure Data">
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.02); border: 1px dashed #30363d;">
+                        <h3 class="mt-0 h4 text-info">Ejemplo académico</h3>
+                        <p class="mb-0">
+                            En este proyecto académico, el control de acceso se simula mediante una <strong>página de intranet</strong> 
+                            que solicita credenciales cifradas. Este mecanismo demuestra de forma práctica cómo se interpone una capa 
+                            de seguridad entre el usuario y los recursos protegidos.
+                        </p>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a href="index.html#blog" class="btn btn-cyber">
+                            &lt; Volver_al_blog /&gt;
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+
+            <footer class="text-center mt-5 py-4 text-muted">
+                <small>SYS_ADMIN @ 2023 | Blog de Ciberseguridad Avanzada</small>
+            </footer>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

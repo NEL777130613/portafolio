@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelda Rojas Erazo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+  
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a href="#inicio" class="navbar-brand d-flex align-items-center">
+                <img src="123 (1).png" alt="Logo" width="100" class="me-2">
+                <span class="text-primary">Nelda Rojas Erazo</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Blog</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                    <!-- BOTÓN INTRANET -->
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-primary"
+                           href="intranet.html"
+                           target="_blank">
+                            Intranet
+                        </a>
+                    </li>
+                    <!-- FIN BOTÓN INTRANET -->
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div id="carouselE1" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="hover">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselE1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselE1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselE1" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="INTELIGENCIA ARTIFICIAL.jpg" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption d-none d-md-block text-white">
+                <h5>Soluciones innovadoras</h5>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#servicios" class="btn btn-primary">Servicios</a>
+                    <a href="#contacto" class="btn btn-primary">Contacto</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="DISEÑO.jpg" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption d-none d-md-block text-white">
+                <h5>Innovación</h5>
+                <p>Descubre cómo podemos ayudarte a innovar en tu proyecto.</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#servicios" class="btn btn-primary">Más Información</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="marketing-digital-para-ecommerce.jpg" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption d-none d-md-block text-white">
+                <h5>Marketing Digital</h5>
+                <p>Desarrollo de estrategias de marketing digital efectivas para tu negocio.</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#servicios" class="btn btn-primary">Más Información</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselE1" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselE1" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+</div>
+
+<section id="servicios" class="py-5">
+    <div class="container">
+        <h1 class="text-center mb-5"><strong>Nuestros Servicios</strong></h1>
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-primary pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Autocad</h3>
+                        <p>Diseño y modelado en 2D y 3D con software AutoCAD para proyectos arquitectónicos y estructurales.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-success pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Diseño gráfico</h3>
+                        <p>Diseño de logotipos, flyers, banners y otros materiales gráficos para promocionar tu marca.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-danger pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Ofimática</h3>
+                        <p>Manejo de software de oficina como Word, Excel, PowerPoint y otros para mejorar la productividad.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-info pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Inteligencia Artificial</h3>
+                        <p>Desarrollo e implementación de soluciones de IA para automatización de procesos, análisis de datos y mejora de la eficiencia operativa.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-warning text-dark pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Desarrollo Web</h3>
+                        <p>Creación de sitios web modernos y funcionales, con diseño responsivo y optimización para motores de búsqueda.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card text-white text-center bg-secondary pb-2 h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Gestión de Proyectos</h3>
+                        <p>Administración integral de proyectos desde la planificación hasta la entrega, asegurando calidad, presupuesto y cronograma.</p>
+                        <a href="#contacto" class="btn btn-light">Solicitar servicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="proyectos" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Mis Proyectos y Habilidades</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&q=80&w=800" alt="Enseñanza de Español" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Enseñanza de Español</h5>
+                        <p class="card-text">Clases personalizadas y recursos didácticos para alumnos de diferentes niveles.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=800" alt="Diseño Gráfico" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Diseño Gráfico</h5>
+                        <p class="card-text">Proyectos creativos en CorelDRAW e Illustrator, desde ilustraciones hasta plantillas profesionales.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800" alt="Programación Web" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Programación Web</h5>
+                        <p class="card-text">Desarrollo de sitios web en HTML, CSS, JavaScript y PHP con bases de datos MySQL.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Marketing Digital" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Marketing Digital</h5>
+                        <p class="card-text">Diseño de estrategias digitales y gestión de campañas para marcas como Munay Ki.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxek6V9B4_e7PcpG_p2z4Grsm3bvEImonRkA&s" alt="Administración" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Gestión y Administración</h5>
+                        <p class="card-text">Organización, planificación y control de procesos administrativos y educativos.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card bg-light shadow-sm border-0 h-100">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" alt="Inteligencia Artificial" class="card-img-top" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Inteligencia Artificial</h5>
+                        <p class="card-text">Proyectos y prácticas con herramientas de IA para análisis de datos y soluciones inteligentes.</p>
+                        <a href="#" class="btn btn-primary w-100">Ver Proyecto</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="blog" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Blog</h2>
+
+        <div class="row g-4">
+
+            <!-- ARTÍCULO 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">¿Qué es ciberseguridad?</h5>
+                        <p class="card-text">
+                            Concepto, características y utilidad.
+                        </p>
+                        <a href="blog-ciberseguridad.html" class="btn btn-outline-primary btn-sm">
+                            Leer más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ARTÍCULO 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Importancia del Control de Acceso</h5>
+                        <p class="card-text">
+                            Cómo la autenticación y autorización protegen la información.
+                        </p>
+                        <a href="blog-control-acceso.html" class="btn btn-outline-primary btn-sm">
+                            Leer más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ARTÍCULO 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Diseño Web Responsivo</h5>
+                        <p class="card-text">
+                            Adaptación de sitios web a diferentes dispositivos y pantallas.
+                        </p>
+                        <a href="blog-diseno-web.html" class="btn btn-outline-primary btn-sm">
+                            Leer más
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<section id="contacto" class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center mb-5">
+                <h2>Contáctanos</h2>
+                <p>¿Tienes un proyecto en mente? Escríbenos y te ayudaremos a hacerlo realidad.</p>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <form>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Nombre">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Email">
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="5" placeholder="Mensaje"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5 class="footer-title">Nelda Rojas Erazo</h5>
+                <p>Soy una profesional multidisciplinaria especializada en enseñanza de español, diseño gráfico, programación web y marketing digital. Me apasiona crear soluciones creativas y eficientes, enfocadas en la excelencia y la satisfacción de quienes confían en mi trabajo.</p>
+                <div class="social-links mt-3">
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h5 class="footer-title">Enlaces</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#inicio" class="text-white text-decoration-none">Inicio</a></li>
+                    <li class="mb-2"><a href="#servicios" class="text-white text-decoration-none">Servicios</a></li>
+                    <li class="mb-2"><a href="#proyectos" class="text-white text-decoration-none">Proyectos</a></li>
+                    <li class="mb-2"><a href="#contacto" class="text-white text-decoration-none">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="footer-title">Servicios</h5>
+                <ul class="list-unstyled">
+                   <li class="mb-2"><a href="#habilidades" class="text-white text-decoration-none">Enseñanza de Español</a></li>
+                   <li class="mb-2"><a href="#habilidades" class="text-white text-decoration-none">Diseño en CorelDRAW e Illustrator</a></li>
+                   <li class="mb-2"><a href="#habilidades" class="text-white text-decoration-none">Programación Web (HTML, CSS, JS, PHP)</a></li>
+                   <li class="mb-2"><a href="#habilidades" class="text-white text-decoration-none">Conocimientos en Inteligencia Artificial</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="footer-title">Suscríbete</h5>
+                <p>Recibe nuestras últimas noticias y proyectos destacados.</p>
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Tu email">
+                    <button class="btn btn-secondary" type="button">Enviar</button>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4 bg-light">
+        <div class="row">
+            <div class="col text-center">
+                <p class="mb-0">© 2023 EdilConstruct. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #020024 0%,
+        #090979 40%,
+        #00d4ff 100%
+    );
+    color: #2c3e50;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand span {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #004080 !important;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #2c3e50 !important;
+    margin-left: 0.5rem;
+    position: relative;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #007bff !important;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #007bff;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+
+.carousel-item img {
+    height: 85vh;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+}
+
+.carousel-caption h5 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #8fd3ff;
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+}
+
+.carousel-caption .btn {
+    font-weight: 600;
+    padding: 0.6rem 1.4rem;
+}
+
+/* =========================
+   SECCIONES GENERALES
+========================= */
+
+section {
+    padding: 80px 0;
+}
+
+section h1,
+section h2 {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+section.bg-light h2 {
+    color: #004080;
+}
+
+/* =========================
+   SERVICIOS
+========================= */
+
+#servicios .card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#servicios .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#servicios .card-title {
+    font-weight: bold;
+}
+
+#servicios .btn {
+    font-weight: 600;
+}
+
+/* =========================
+   PROYECTOS
+========================= */
+
+#proyectos h2 {
+    color: #ffffff;
+}
+
+#proyectos .card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+#proyectos .card:hover {
+    transform: translateY(-8px);
+}
+
+#proyectos img {
+    height: 230px;
+    object-fit: cover;
+}
+
+#proyectos .card-title {
+    color: #004080;
+    font-weight: 600;
+}
+
+/* =========================
+   BLOG
+========================= */
+
+#blog {
+    background-color: #f8f9fa;
+}
+
+#blog h2 {
+    color: #004080;
+    font-weight: 700;
+}
+
+#blog .card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#blog .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#blog .card-title {
+    font-weight: 600;
+    color: #004080;
+}
+
+#blog .btn-outline-primary {
+    font-weight: 600;
+}
+
+/* =========================
+   CONTACTO
+========================= */
+
+#contacto h2 {
+    color: #ffffff;
+}
+
+#contacto p {
+    color: #e0e0e0;
+}
+
+#contacto .form-control {
+    border-radius: 10px;
+    padding: 0.75rem;
+}
+
+#contacto .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+#contacto .btn-primary {
+    font-weight: 600;
+    padding: 0.7rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #212529;
+}
+
+.footer-title {
+    color: #8fd3ff;
+    font-weight: bold;
+}
+
+footer p,
+footer a {
+    font-size: 0.95rem;
+}
+
+footer a:hover {
+    color: #007bff !important;
+}
+
+.social-links a {
+    font-size: 1.4rem;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 60vh;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.8rem;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
